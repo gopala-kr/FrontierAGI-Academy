@@ -6,7 +6,7 @@
 
 -------------
 <!-- STATS:START -->
-**384 articles**          · **38 series**        · **22 interactive maps** + **9 series hubs**                             **newest post 2026-11-23**
+**384 articles**  |        · **38 series**    |    · **22 interactive maps** + **9 series hubs**                    |         **newest post 2026-11-23**
 <!-- STATS:END -->
 ----------------
 

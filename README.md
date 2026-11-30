@@ -505,10 +505,7 @@ Phase 5 (founder to CEO) → Phase 6 (the research engine) → Phase 7 (Maestro-
 | 24 | 🛡️ [The Maestro, Bridge to Season 3, Part 1: Safe Areas to Bet On](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/maestro-bridge-safe-bets.html) | 10 min |
 | 25 | 🎯 [The Maestro, Bridge to Season 3, Part 2: Positioning Maestro](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/maestro-bridge-positioning.html) | 10 min |
 
-#### 📰 AI Market Pulse: the month in the AI market
 
-One issue a month: the top moves, funding, what the labs shipped, new entrants, customer signals and a check on our 2027 predictions.  
-<sub>1 articles</sub>
 
 | # | Article | Read |
 |---|---|---|

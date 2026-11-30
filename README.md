@@ -507,9 +507,6 @@ Phase 5 (founder to CEO) → Phase 6 (the research engine) → Phase 7 (Maestro-
 
 
 
-| # | Article | Read |
-|---|---|---|
-| 1 | 📰 [AI Market Pulse, November 2026: Issue #1](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/market-pulse-2026-11.html) | 5 min |
 
 #### 📚 Foundations: the AI market, November 2026
 

@@ -4,15 +4,11 @@
 
 🌐 **[Open the live site](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy)** · 🧭 **[Start here](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/start-here.html)** · 📚 **[All articles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/blog.html)**
 
--------------
 <!-- STATS:START -->
-**384 articles**  |        · **38 series**    |    · **22 interactive maps** + **9 series hubs**                    |         ***Newest post: 2026-11-23***
+**472 articles** · **54 series** · **50 interactive maps** + **11 series hubs** · newest post 2026-12-09
 <!-- STATS:END -->
-----------------
 
 <a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy"><img src="assets/readme/home.webp" alt="FrontierAGI Academy homepage" width="100%"></a>
-
-----------
 
 **On this page:** [🗺️ Interactive maps](#maps) · [📚 Articles by series](#articles) · [🛠️ For contributors](#contributors)
 
@@ -33,11 +29,11 @@ Click any picture to open the live map. 🎞️ marks an animated preview.
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/benchmarks.html"><img src="assets/readme/benchmarks.webp" alt="Frontier Benchmark Tracker" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/benchmarks.html">Frontier Benchmark Tracker</a></b><br>Latest benchmark scores across 8 kinds of task, each labelled by who measured it.<br><sub>Data: <code>data/benchmarks.json</code></sub></td>
-<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/hf-paper-themes.html"><img src="assets/readme/hf-paper-themes.webp" alt="HF Paper Themes" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/hf-paper-themes.html">HF Paper Themes</a></b><br>Monthly top Hugging Face Daily Papers grouped by theme.<br><sub>Data: <code>data/hf-papers.json</code></sub></td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agi-waves.html"><img src="assets/readme/agi-waves.gif" alt="AI Waves" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agi-waves.html">AI Waves</a></b> 🎞️<br>Seven nested waves from ML to agentic AI, plus our predicted next wave and AGI; grows from a big bang, with each wave's timeline.</td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/hf-paper-themes.html"><img src="assets/readme/hf-paper-themes.webp" alt="HF Paper Themes" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/hf-paper-themes.html">HF Paper Themes</a></b><br>Monthly top Hugging Face Daily Papers grouped by theme.<br><sub>Data: <code>data/hf-papers.json</code></sub></td>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/rsi-evolution.html"><img src="assets/readme/rsi-evolution.webp" alt="RSI Evolution Map" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/rsi-evolution.html">RSI Evolution Map</a></b><br>Recursive self-improvement research by autonomy level (L1–L5) and what gets rewritten.<br><sub>Data: <code>data/rsi-papers.json</code></sub></td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -50,7 +46,7 @@ Click any picture to open the live map. 🎞️ marks an animated preview.
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/threads.html"><img src="assets/readme/threads.webp" alt="Threads" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/threads.html">Threads</a></b><br>Every article series as a metro line, plus a month-by-month publishing history.<br><sub>Data: <code>blog/series.json</code></sub></td>
-<td width="50%"></td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/mit-breakthroughs.html"><img src="assets/readme/mit-breakthroughs.webp" alt="MIT Breakthroughs, 2001–2026" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/mit-breakthroughs.html">MIT Breakthroughs, 2001–2026</a></b><br>All 250 picks from MIT Technology Review's yearly lists, scored by what happened (our reading).</td>
 </tr>
 </table>
 
@@ -75,12 +71,52 @@ Click any picture to open the live map. 🎞️ marks an animated preview.
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agentic-framework.html"><img src="assets/readme/agentic-framework.webp" alt="Agentic AI: A Complete Framework" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agentic-framework.html">Agentic AI: A Complete Framework</a></b><br>Five nested circles from AI & ML to agentic AI, 70+ capability notes, next wave and AGI columns.</td>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-anatomy-stack.html"><img src="assets/readme/agent-anatomy-stack.webp" alt="AI Agent Anatomy and Tech Stack" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-anatomy-stack.html">AI Agent Anatomy and Tech Stack</a></b><br>How every agent works (perceive, think, plan, act, remember), the tools that fill each block, and one task followed end to end.</td>
-<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/claude-code-kit.html"><img src="assets/readme/claude-code-kit.webp" alt="Claude Code: The Agent Development Kit" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/claude-code-kit.html">Claude Code: The Agent Development Kit</a></b><br>CLAUDE.md, skills, hooks, subagents and plugins, with a playable session in a mock terminal.</td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/claude-code-kit.html"><img src="assets/readme/claude-code-kit.webp" alt="Claude Code: The Agent Development Kit" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/claude-code-kit.html">Claude Code: The Agent Development Kit</a></b><br>CLAUDE.md, skills, hooks, subagents and plugins, with a playable session in a mock terminal.</td>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/ai-coding-layers.html"><img src="assets/readme/ai-coding-layers.webp" alt="AI Coding in Five Layers" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/ai-coding-layers.html">AI Coding in Five Layers</a></b><br>Model → harness → loop → graph → software factory, original vs corrected, with a ticket run through all five.</td>
-<td width="50%"></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/software-factory-floor.html"><img src="assets/readme/software-factory-floor.webp" alt="The Factory Floor" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/software-factory-floor.html">The Factory Floor</a></b><br>A software factory as a live production line: add agents, weaken gates, overload reviewers and watch escaped defects (toy simulation).</td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/fde-market.html"><img src="assets/readme/fde-market.webp" alt="The FDE Market" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/fde-market.html">The FDE Market</a></b><br>255 forward deployed engineering postings from ten companies’ job boards: filter by company, region, level and skill; compare pay.<br><sub>Data: <code>data/fde-postings.json</code></sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-memory.html"><img src="assets/readme/agent-memory.webp" alt="How AI Agents Remember" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-memory.html">How AI Agents Remember</a></b><br>Episodic, semantic, working and procedural memory, with five animated flows.</td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-lifecycle.html"><img src="assets/readme/agent-lifecycle.webp" alt="Agent Development Lifecycle" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-lifecycle.html">Agent Development Lifecycle</a></b><br>Scaffold, run, eval, deploy and observe with an animated security gate.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/sdlc-adlc-map.html"><img src="assets/readme/sdlc-adlc-map.webp" alt="SDLC → ADLC, Side by Side" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/sdlc-adlc-map.html">SDLC → ADLC, Side by Side</a></b><br>Eight stages from 1970 to 2026, with a people / agents toggle.</td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-architectures.html"><img src="assets/readme/agent-architectures.webp" alt="Six Agent Architectures" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-architectures.html">Six Agent Architectures</a></b><br>From chatbot to enterprise agent, with a "which level do you need?" chooser.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/rag-compare.html"><img src="assets/readme/rag-compare.webp" alt="RAG vs Agentic RAG vs Graph RAG" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/rag-compare.html">RAG vs Agentic RAG vs Graph RAG</a></b><br>Three retrieval designs side by side, animated, with local and global graph search.</td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/llm-gateway.html"><img src="assets/readme/llm-gateway.webp" alt="LLM Gateway" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/llm-gateway.html">LLM Gateway</a></b><br>Keys, guardrails, semantic cache, routing and fallback for every model call.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-protocols.html"><img src="assets/readme/agent-protocols.webp" alt="Agent Protocols, Traced" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-protocols.html">Agent Protocols, Traced</a></b><br>One agent purchase across MCP, A2A, ACP/UCP, AP2 and x402, message by message.</td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/computer-use-loop.html"><img src="assets/readme/computer-use-loop.webp" alt="Computer Use, Step by Step" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/computer-use-loop.html">Computer Use, Step by Step</a></b><br>An agent books a room by pixels, page structure or code; add an injection and a human gate.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/context-window-live.html"><img src="assets/readme/context-window-live.webp" alt="The Context Window, Live" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/context-window-live.html">The Context Window, Live</a></b><br>One agent task fills a window; switch on clearing, compaction, sub-agents and caching.</td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/multi-agent-patterns.html"><img src="assets/readme/multi-agent-patterns.webp" alt="Multi-Agent Patterns, Side by Side" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/multi-agent-patterns.html">Multi-Agent Patterns, Side by Side</a></b><br>One task through seven ways of arranging agents; add a wrong fact and see who catches it.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/voice-call-latency.html"><img src="assets/readme/voice-call-latency.webp" alt="A Voice Call, Millisecond by Millisecond" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/voice-call-latency.html">A Voice Call, Millisecond by Millisecond</a></b><br>One turn of a support call as a latency waterfall; switch architecture, line, tools and interruptions.</td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/local-agent-chooser.html"><img src="assets/readme/local-agent-chooser.webp" alt="Where Should Your Agent Run?" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/local-agent-chooser.html">Where Should Your Agent Run?</a></b><br>Frontier API vs self-hosted open model vs on-device: cost, privacy, difficulty, offline and hardware fit.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-companies.html"><img src="assets/readme/agent-companies.webp" alt="Who Makes Money From Agents" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-companies.html">Who Makes Money From Agents</a></b><br>Nine vertical agent companies by autonomy, reported revenue or valuation, and pricing model.<br><sub>Data: <code>data/agent-companies.json</code></sub></td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-opportunity-map.html"><img src="assets/readme/agent-opportunity-map.webp" alt="The Agent Opportunity Map" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-opportunity-map.html">The Agent Opportunity Map</a></b><br>Ten industries × eight workflows: where agents can do the work today, how crowded the market is, and where the next products are.<br><sub>Data: <code>data/enterprise-agents.json</code></sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html"><img src="assets/readme/agent-incidents.webp" alt="The Agent Incident Timeline" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-incidents.html">The Agent Incident Timeline</a></b><br>Fourteen public agent incidents by type, stack layer and severity, with cause, fix and source.<br><sub>Data: <code>data/agent-incidents.json</code></sub></td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-eval-lab.html"><img src="assets/readme/agent-eval-lab.webp" alt="The Eval Dashboard" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-eval-lab.html">The Eval Dashboard</a></b><br>Forty cases, three versions of a simulated refund agent, pass rates by slice, regressions and a release gate.<br><sub>Data: <code>data/code/eval-agent-gates/run_evals.py</code></sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-design-patterns.html"><img src="assets/readme/agent-design-patterns.webp" alt="Design Patterns Across Papers" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-design-patterns.html">Design Patterns Across Papers</a></b><br>Six agent systems (MACRS, Eureka, ChainBuddy, WebVoyager, MuLan, OpenClaw) against seven design patterns; tap a cell for how each uses it.<br><sub>Data: <code>scripts/generators/paper-designs/map.py</code></sub></td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html"><img src="assets/readme/harness-timeline.webp" alt="Timeline of Harness Systems" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/harness-timeline.html">Timeline of Harness Systems</a></b><br>Milestones in agent harnesses, 2022 to 2026, in seven parts.</td>
 </tr>
 </table>
 
@@ -102,7 +138,20 @@ Click any picture to open the live map. 🎞️ marks an animated preview.
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/ai-world-map.html"><img src="assets/readme/ai-world-map.webp" alt="AI World Map" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/ai-world-map.html">AI World Map</a></b><br>Money, models, compute, sovereign GPUs and papers by country.<br><sub>Data: <code>data/ai-world-map.json</code></sub></td>
-<td width="50%"></td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/tech-jobs-history.html"><img src="assets/readme/tech-jobs-history.webp" alt="Tech Jobs Through Time" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/tech-jobs-history.html">Tech Jobs Through Time</a></b><br>Job families as waves from 1945 to 2030, with merges and splits.<br><sub>Data: <code>data/tech-jobs-history.json</code></sub></td>
+</tr>
+</table>
+
+### 🔬 Lab platforms
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/claude-platform-rings.html"><img src="assets/readme/claude-platform-rings.webp" alt="The Claude Platform in Rings" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/claude-platform-rings.html">The Claude Platform in Rings</a></b><br>Model → Messages API → tool loop → agent harness → products as rotating rings, with each layer's timeline.<br><sub>Data: <code>data/lab-updates.json</code></sub></td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/claude-evolution.html"><img src="assets/readme/claude-evolution.webp" alt="How Claude Evolved" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/claude-evolution.html">How Claude Evolved</a></b><br>Every Anthropic announcement since 2023 in seven lanes.<br><sub>Data: <code>data/lab-updates.json</code></sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/openai-platform-rings.html"><img src="assets/readme/openai-platform-rings.webp" alt="The OpenAI Platform in Rings" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/openai-platform-rings.html">The OpenAI Platform in Rings</a></b><br>Models → developer platform → tools → agent stack → products, with each layer's timeline.<br><sub>Data: <code>data/lab-updates.json</code></sub></td>
+<td width="50%" valign="top"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/openai-evolution.html"><img src="assets/readme/openai-evolution.webp" alt="How OpenAI Evolved" width="100%"></a><br><b><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/openai-evolution.html">How OpenAI Evolved</a></b><br>Every OpenAI announcement since 2021 in seven lanes.<br><sub>Data: <code>data/lab-updates.json</code></sub></td>
 </tr>
 </table>
 
@@ -111,16 +160,20 @@ Click any picture to open the live map. 🎞️ marks an animated preview.
 <table>
 <tr>
 <td width="33%" align="center"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/compute-stack.html"><img src="assets/readme/hub-compute-stack.webp" alt="AI Compute Stack" width="100%"></a><br><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/compute-stack.html"><b>AI Compute Stack</b></a></td>
+<td width="33%" align="center"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/google-platform-rings.html"><img src="assets/readme/google-platform-rings.webp" alt="Google DeepMind Platform in Rings" width="100%"></a><br><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/google-platform-rings.html"><b>Google DeepMind Platform in Rings</b></a></td>
+<td width="33%" align="center"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/google-evolution.html"><img src="assets/readme/google-evolution.webp" alt="How Google DeepMind Evolved" width="100%"></a><br><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/google-evolution.html"><b>How Google DeepMind Evolved</b></a></td>
+</tr>
+<tr>
 <td width="33%" align="center"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/producing-intelligence.html"><img src="assets/readme/hub-producing-intelligence.webp" alt="Producing Intelligence" width="100%"></a><br><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/producing-intelligence.html"><b>Producing Intelligence</b></a></td>
 <td width="33%" align="center"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/who-runs-the-ai-factory.html"><img src="assets/readme/hub-who-runs-the-ai-factory.webp" alt="Who Runs the AI Factory" width="100%"></a><br><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/who-runs-the-ai-factory.html"><b>Who Runs the AI Factory</b></a></td>
+<td width="33%" align="center"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/ai-factories.html"><img src="assets/readme/hub-ai-factories.webp" alt="AI Factories" width="100%"></a><br><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/ai-factories.html"><b>AI Factories</b></a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/ai-factories.html"><img src="assets/readme/hub-ai-factories.webp" alt="AI Factories" width="100%"></a><br><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/ai-factories.html"><b>AI Factories</b></a></td>
 <td width="33%" align="center"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/ai-factory-service.html"><img src="assets/readme/hub-ai-factory-service.webp" alt="AI Factory as a Service" width="100%"></a><br><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/ai-factory-service.html"><b>AI Factory as a Service</b></a></td>
 <td width="33%" align="center"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/ml-layer.html"><img src="assets/readme/hub-ml-layer.webp" alt="ML Layer" width="100%"></a><br><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/ml-layer.html"><b>ML Layer</b></a></td>
+<td width="33%" align="center"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/data-layer.html"><img src="assets/readme/hub-data-layer.webp" alt="Data Layer" width="100%"></a><br><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/data-layer.html"><b>Data Layer</b></a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/data-layer.html"><img src="assets/readme/hub-data-layer.webp" alt="Data Layer" width="100%"></a><br><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/data-layer.html"><b>Data Layer</b></a></td>
 <td width="33%" align="center"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/eval-layer.html"><img src="assets/readme/hub-eval-layer.webp" alt="Evaluation Layer" width="100%"></a><br><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/eval-layer.html"><b>Evaluation Layer</b></a></td>
 <td width="33%" align="center"><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-layer.html"><img src="assets/readme/hub-agent-layer.webp" alt="Agent Layer" width="100%"></a><br><a href="https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/agent-layer.html"><b>Agent Layer</b></a></td>
 </tr>
@@ -325,6 +378,25 @@ The AI factory's machine-learning software, component by component: the map → 
 | 7 | ⚡ [Serving the Model: vLLM, SGLang, TensorRT-LLM and the Engines That Turn GPUs into Tokens](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ml-inference-engines.html) | 29 min |
 | 8 | 🤖 [The Top of the Stack: Agent Runtimes, Tool Protocols and the Software That Lets Models Act](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ml-agent-runtimes.html) | 28 min |
 
+#### 🛰️ Serving One Model, Step by Step: Inference Engineering on One Example
+
+One made-up insurer serves one open model (Qwen3-8B) on its own GPUs, from a single request to a production cluster. Every part adds one problem and one fix, with a runnable script, an interactive calculator, a "predict first" check and a running scoreboard of speed and cost. Parts 0–8 are out: the physics, then a real engine, batching, PagedAttention and prefix caching, quantisation and speculative decoding; many GPUs, clusters and production follow.  
+<sub>9 articles</sub>
+
+🆕 *Newest series.*
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🛰️ [Serving One Model, Part 0: One Request, End to End](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-00-one-request.html) | 6 min |
+| 2 | 📦 [Serving One Model, Part 1: The Model on Disk: Files, Parameters and Bytes](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-01-model-files.html) | 5 min |
+| 3 | 🔁 [Serving One Model, Part 2: Tokens and the Decode Loop: Why Answers Take Seconds](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-02-decode-loop.html) | 5 min |
+| 4 | 📈 [Serving One Model, Part 3: GPU Physics: Memory, Bandwidth and the Roofline](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-03-gpu-roofline.html) | 5 min |
+| 5 | 🧮 [Serving One Model, Part 4: The KV Cache: How Many Users Fit on One GPU](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-04-kv-cache.html) | 6 min |
+| 6 | 🖥️ [Serving One Model, Part 5: First Server: llama.cpp vs vLLM](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-05-first-server.html) | 6 min |
+| 7 | 🚦 [Serving One Model, Part 6: Batching and the Scheduler](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-06-batching.html) | 6 min |
+| 8 | 🧱 [Serving One Model, Part 7: PagedAttention and Prefix Caching](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-07-paged-prefix.html) | 6 min |
+| 9 | ✂️ [Serving One Model, Part 8: Cheaper: Quantisation and Speculative Decoding](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/srv-08-cheaper.html) | 6 min |
+
 #### 🗃️ Inside the Data Layer: How AI Factories Collect, Clean and Feed Data
 
 The data that feeds the AI factory, stage by stage: the map → crawling and sourcing → filtering and deduplication → synthetic data → human data → mixtures → data infrastructure → law and the data wall.  
@@ -344,7 +416,7 @@ The data that feeds the AI factory, stage by stage: the map → crawling and sou
 #### 🎯 Inside the Evaluation Layer: How Frontier Models Are Tested Before and After They Ship
 
 Every test a model faces, stage by stage: the map → contamination and saturation → LLM judges → humans and arenas → agent and long-task evals → safety and dangerous-capability evals → from score to ship.  
-<sub>7 articles · 🧭 [Hub page](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/eval-layer.html)</sub>
+<sub>8 articles · 🧭 [Hub page](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/pages/eval-layer.html)</sub>
 
 | # | Article | Read |
 |---|---|---|
@@ -353,8 +425,9 @@ Every test a model faces, stage by stage: the map → contamination and saturati
 | 3 | ⚖️ [Models Grading Models: LLM Judges, Reward Models and How They Get Fooled](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-llm-judges.html) | 22 min |
 | 4 | 🙋 [Humans in the Loop: Arenas, Expert Graders and What a Vote Really Measures](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-human-arenas.html) | 23 min |
 | 5 | 🤖 [Grading Agents: Long Tasks, Live Environments and Why Reliability Beats a Single Score](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agents-long-tasks.html) | 24 min |
-| 6 | 🛡️ [Testing for Danger: Dangerous-Capability Evals, Safety Thresholds and Models That Know They Are Being Tested](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-safety-capability.html) | 25 min |
-| 7 | 🚦 [From Score to Ship: How Evaluation Results Become a Launch Decision](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-score-to-ship.html) | 22 min |
+| 6 | 🗣️ [When Agents Get It Wrong: Fake Citations, Invented Policies and Who Pays](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-wrong-answers.html) | 7 min |
+| 7 | 🛡️ [Testing for Danger: Dangerous-Capability Evals, Safety Thresholds and Models That Know They Are Being Tested](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-safety-capability.html) | 25 min |
+| 8 | 🚦 [From Score to Ship: How Evaluation Results Become a Launch Decision](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-score-to-ship.html) | 22 min |
 
 #### 🤖 Inside the Agent Layer: The Infrastructure That Runs AI Agents at Scale
 
@@ -375,10 +448,82 @@ What runs between a request and the 400th tool call: the map → sandboxes → d
 
 ### 07 · Agents in Production
 
-#### 🧩 Agentic AI System Designs: The Agent Systems the Labs Have Built, Taken Apart
+#### 🕸️ Multi-Agent Orchestration: Patterns, Trade-offs and Failures
+
+When to use more than one agent and how to arrange them: chains, routers, parallel voting, evaluator loops, supervisors, hand-offs, debate and hierarchies; how the frameworks implement them; why multi-agent systems fail and what they cost. With two runnable simulations.  
+<sub>4 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🕸️ [Multi-Agent Orchestration, Mapped: Eight Patterns and When to Use Them](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/multi-agent-map.html) | 8 min |
+| 2 | 🧑‍✈️ [Supervisors and Hand-offs: Who Owns the Conversation](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/multi-agent-supervisor-handoff.html) | 7 min |
+| 3 | 🗳️ [Many Minds on One Task: Parallel Work, Voting, Critique and Debate](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/multi-agent-parallel-debate.html) | 7 min |
+| 4 | 🧯 [Why Multi-Agent Systems Fail, What They Cost, and How to Test Them](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/multi-agent-failures-cost.html) | 7 min |
+
+#### 🔌 Agent Protocols: How Agents Talk to Tools, to Each Other and to Merchants
+
+Read from the specifications themselves: the protocol stack and which ones you need, MCP in depth (including the 2026 stateless revision), A2A 1.0 in depth, and agent payments compared: ACP, UCP, AP2 mandates and x402.  
+<sub>4 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🗺️ [Agent Protocols, Mapped: MCP, A2A, Commerce and Payments](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-protocols-map.html) | 8 min |
+| 2 | 🔌 [MCP in Depth: How Agents Talk to Tools (and Why It Went Stateless)](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-protocols-mcp.html) | 7 min |
+| 3 | 🤝 [A2A in Depth: How Agents Hand Work to Other Agents](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-protocols-a2a.html) | 6 min |
+| 4 | 💳 [When Agents Pay: ACP, UCP, AP2 and x402 Compared](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-protocols-payments.html) | 6 min |
+
+#### 🖱️ Computer-Use and Browser Agents: AI That Clicks, Types and Browses
+
+From the labs’ docs and the open-source repos: the loop and three ways to see a screen, benchmarks from 15% to 89%, Anthropic’s, OpenAI’s and Google’s tools taken apart, browser-use, Stagehand and Playwright MCP, and how to run these agents safely and affordably.  
+<sub>4 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🖱️ [Computer-Use and Browser Agents, Mapped: How AI Learned to Click](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/computer-use-map.html) | 6 min |
+| 2 | 🧪 [Inside the Labs’ Computer-Use Tools: Claude, OpenAI and Gemini Compared](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/computer-use-labs.html) | 6 min |
+| 3 | 🛠️ [Building a Browser Agent: browser-use, Stagehand, Playwright MCP and Cloud Browsers](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/computer-use-open-source.html) | 5 min |
+| 4 | 🛡️ [Computer-Use Agents in Production: Injection, Sandboxes, Approvals and Cost](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/computer-use-safety.html) | 5 min |
+
+#### 🪟 Context Engineering: Choosing What Goes in an Agent’s Window
+
+What fills a context window and why bigger windows did not solve it; prompts, tools, retrieval and skills; compaction, notes and sub-agents for long tasks; prompt caching, ordering and how to measure a change. With a budget calculator and two runnable simulations.  
+<sub>4 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🪟 [Context Engineering, Explained: What Goes in an Agent’s Window](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/context-eng-map.html) | 9 min |
+| 2 | 🧺 [What Goes In and What Stays Out: Prompts, Tools, Retrieval and Skills](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/context-eng-what-goes-in.html) | 8 min |
+| 3 | 🧵 [Long Tasks Without Losing the Plot: Compaction, Notes and Sub-Agents](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/context-eng-long-tasks.html) | 8 min |
+| 4 | 💸 [Context Costs Money: Caching, Ordering and Measuring What Works](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/context-eng-caching-evals.html) | 7 min |
+
+#### 🎙️ Voice and Real-Time Agents: Talking to Machines at the Speed of Conversation
+
+Why voice is harder than chat, cascade vs speech-to-speech, turn detection and interruptions; where the milliseconds go; building with realtime APIs, Pipecat, LiveKit and Twilio; testing, cost per minute, consent and India’s languages. With two runnable scripts.  
+<sub>4 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🎙️ [Voice and Real-Time Agents, Mapped: Why Talking Is Harder Than Typing](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/voice-agents-map.html) | 7 min |
+| 2 | ⏱️ [The Latency Budget: Where the Milliseconds Go in a Voice Agent](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/voice-agents-latency.html) | 7 min |
+| 3 | 🛠️ [Building a Voice Agent: Realtime APIs, Pipecat, LiveKit and the Phone Line](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/voice-agents-building.html) | 6 min |
+| 4 | 📞 [Voice Agents in Production: Testing, Cost, Consent and India](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/voice-agents-production.html) | 6 min |
+
+#### 💻 On-Device and Open-Weight Agents: Running Your Own Model
+
+Why teams run open-weight models, the runtimes (Ollama, llama.cpp, vLLM, SGLang, MLX), quantisation and a memory calculator, small-model tool calls and constrained output, hybrid designs, and a cost model with India figures.  
+<sub>4 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 💻 [Open-Weight and On-Device Agents: Why Run Your Own Model?](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/local-agents-landscape.html) | 5 min |
+| 2 | ⚙️ [Running a Model Yourself: Ollama, llama.cpp, vLLM, MLX and Quantisation](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/local-agents-running.html) | 5 min |
+| 3 | 🔧 [Agents on Small Models: Tool Calls, Constrained Output and Hybrid Designs](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/local-agents-small.html) | 5 min |
+| 4 | 🇮🇳 [Local Agents in Practice: Cost, Privacy, Sovereignty and India](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/local-agents-cost.html) | 5 min |
+
+#### 07.4 Agentic AI System Designs: The Agent Systems the Labs Have Built, Taken Apart
 
 Four kinds of agent system (frameworks, harnesses, runtimes, builders), each system dismantled layer by layer: an eight-layer architecture, one task traced through it, failure modes, security, how to build one from scratch and what it costs. Wave 1: the map, the agent loop and five harnesses. Wave 2: six frameworks, one triage agent. Wave 3: four runtimes, one production workload. Wave 4: four builders, one support agent. Series complete.  
-<sub>27 articles</sub>
+<sub>28 articles</sub>
 
 | # | Article | Read |
 |---|---|---|
@@ -409,8 +554,9 @@ Four kinds of agent system (frameworks, harnesses, runtimes, builders), each sys
 | 25 | 🖥️ [The Agent UI Layer: Streaming, Tool Cards and Human Approval](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-ui-layer.html) | 5 min |
 | 26 | 🛡️ [The Agent Production Layer, Tool by Tool](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-production-layer.html) | 5 min |
 | 27 | 🏭 [The Software Factory: The Layer Above the Agent](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agentic-software-factory.html) | 4 min |
+| 28 | 🚪 [The Architecture of an LLM Gateway: Routing, Caching, Guardrails and Cost Tracking](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agentic-llm-gateway.html) | 10 min |
 
-#### 🏗️ Production Agent Blueprints: Reference Architectures by Cloud
+#### 07.5 Production Agent Blueprints: Reference Architectures by Cloud
 
 The whole production system, not one product: users, entry point, planner and specialist agents, models, memory, MCP tools, guardrails, traces, evals and CI/CD, redrawn as architecture diagrams and traced with one refund ticket. One cloud per part, same task and layers so they compare side by side.  
 <sub>5 articles</sub>
@@ -423,12 +569,49 @@ The whole production system, not one product: users, entry point, planner and sp
 | 4 | 🐧 [A Production-Ready AI Agent, Open-Source and Self-Hosted](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agentic-blueprint-oss.html) | 10 min |
 | 5 | ⚖️ [Production AI Agents Compared: Google Cloud, AWS, Azure and Open-Source](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agentic-blueprint-compared.html) | 7 min |
 
+#### 💼 Vertical Agent Companies: Support, Legal, Code and the Business Underneath
+
+Who sells agents for one industry, what they have raised and earned (as reported), per-seat vs per-use vs per-outcome pricing with runnable margin models, how legal and code agents are built, moats, and the labs moving up the stack.  
+<sub>4 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 💼 [Vertical Agent Companies, Mapped: Who Makes Money From Agents](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/vertical-agents-map.html) | 7 min |
+| 2 | 🎧 [Support Agents: Sierra, Decagon, Fin and Paying Per Resolution](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/vertical-agents-support.html) | 6 min |
+| 3 | ⚖️ [Legal and Code Agents: Harvey, Legora, Cursor and Cognition](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/vertical-agents-legal-code.html) | 5 min |
+| 4 | 📈 [The Business of Agent Companies: Pricing, Margins, Moats and the Labs](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/vertical-agents-business.html) | 5 min |
+
+#### 🏢 Agents in the Enterprise: Workflows, Industries, Jobs and Consulting
+
+Four tests for which work agents can take, survey evidence vs company claims, six workflows with a runnable cost model, ten industries, the Klarna, IBM and Salesforce job claims with a headcount model, the platform bets, an opportunity score, and the consulting market.  
+<sub>6 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🏢 [Agents in the Enterprise: Which Work Can Agents Take On?](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ent-agents-map.html) | 6 min |
+| 2 | 🔄 [Six Workflows, Step by Step: Where Agents Save Money and Where They Don’t](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ent-agents-workflows.html) | 6 min |
+| 3 | 🏭 [Agents Industry by Industry: Banking, Insurance, Healthcare, Retail and More](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ent-agents-industries.html) | 6 min |
+| 4 | 👥 [Agents and Jobs: Replace, Reshape or Redeploy?](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ent-agents-jobs.html) | 5 min |
+| 5 | 🎯 [Who Is Betting on Enterprise Agents, and Where the Next Products Are](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ent-agents-bets.html) | 5 min |
+| 6 | 🤝 [Is There Room for AI Consulting? How Firms Buy and Who Gets Paid](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ent-agents-consulting.html) | 5 min |
+
+#### 🏭 Inside the Software Factory: How Agent Fleets Ship Code
+
+The system around coding agents, station by station: intake, specs, parallel agents, gates, the human gate and measurement. Built on primary sources (Stripe’s Minions, GitHub Octoverse 2026, LinearB, DORA), ending with this site’s own one-agent factory and the road to autonomous software.  
+<sub>5 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🏭 [What a Software Factory Is, and What the Numbers Say](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/sf-what-is-a-software-factory.html) | 15 min |
+| 2 | 🧑‍🔧 [Case Study: Stripe’s Minions, 1,300 Agent Pull Requests a Week](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/sf-stripe-minions.html) | 15 min |
+| 3 | 🧱 [Building the Line: Intake, Specs and Parallel Agents](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/sf-building-the-line.html) | 12 min |
+| 4 | 🚦 [Gates, the Human Gate and Measuring the Line](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/sf-gates-and-measures.html) | 12 min |
+| 5 | 🔭 [Our Own Factory, and the Road to Autonomous Software](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/sf-our-factory-and-future.html) | 12 min |
+
 #### 🔁 From SDLC to ADLC: How Software Gets Built When Agents Build It
 
 A 12-part series, complete: sixty years of the software lifecycle, what an agent development lifecycle is, then one stage at a time (requirements → eval sets, design → agent architecture, code → context and tools, test → evaluation, security → guardrails, release → staged rollout, operations → traces and drift, maintenance → continuous improvement), roles, and a playbook. Start with the interactive lifecycle map above.  
 <sub>12 articles</sub>
-
-🆕 *Newest series.*
 
 | # | Article | Read |
 |---|---|---|
@@ -444,6 +627,89 @@ A 12-part series, complete: sixty years of the software lifecycle, what an agent
 | 10 | ♻️ [From SDLC to ADLC, Part 10: Maintenance Becomes Continuous Improvement](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/adlc-maintenance-improvement.html) | 7 min |
 | 11 | 👥 [From SDLC to ADLC, Part 11: Teams and Roles](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/adlc-teams-roles.html) | 7 min |
 | 12 | 🗺️ [From SDLC to ADLC, Part 12: The ADLC Playbook and Maturity Self-Assessment](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/adlc-playbook.html) | 7 min |
+
+#### 🚨 Agent Failures, Case by Case: Wrong Answers, Injection and Destructive Actions
+
+Fourteen public incidents with case files (what happened, root cause, fix, cost, source), the lethal trifecta, a guard-replay script, a script that scores your design against every case, and an incident playbook.  
+<sub>4 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🗣️ [When Agents Get It Wrong: Fake Citations, Invented Policies and Who Pays](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-wrong-answers.html) | 7 min |
+| 2 | 🪤 [Prompt Injection in the Wild: EchoLeak, GitHub MCP, Supabase and the $1 Tahoe](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-injection.html) | 6 min |
+| 3 | 🧨 [Agents That Delete Things: Replit, Gemini CLI, Terraform and Claude Code](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-destructive.html) | 7 min |
+| 4 | 📋 [Learning From Agent Failures: Patterns, Controls and an Incident Playbook](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agent-failures-playbook.html) | 5 min |
+
+#### 🧪 Eval Your Own Agent: Test Set, Graders, Gates and Production
+
+A runnable walkthrough on the site’s refund agent: 40 cases in five slices, action and trajectory graders plus a checked LLM judge, five runs per case, regressions, a release gate, and the CI and production loop.  
+<sub>4 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🧪 [Eval Your Own Agent, Part 1: Build a Test Set That Catches Real Failures](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agent-testset.html) | 6 min |
+| 2 | ⚖️ [Eval Your Own Agent, Part 2: Code Checks, Trajectory Checks and an LLM Judge](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agent-graders.html) | 5 min |
+| 3 | 🚦 [Eval Your Own Agent, Part 3: Run, Compare and Gate a Release](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agent-gates.html) | 5 min |
+| 4 | 🔁 [Eval Your Own Agent, Part 4: Evals in CI, in Production and After Incidents](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/eval-agent-production.html) | 4 min |
+
+#### 🧭 The Forward Deployed Engineer: The People Who Put AI to Work
+
+The role from the job posts up: 255 live postings at ten companies (who hires, pay, regions, skills), an engagement from discovery to handover, how to become one (interviews, India), and a free 24-week curriculum with five capstones.  
+<sub>4 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 📋 [The Forward Deployed Engineer in 2026: What 255 Job Posts Say](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/fde-role-2026.html) | 12 min |
+| 2 | 🛠️ [Inside an FDE Engagement: From First Meeting to Handover](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/fde-engagement.html) | 10 min |
+| 3 | 🧭 [Becoming a Forward Deployed Engineer: Skills, Interviews and Paths In](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/fde-becoming-one.html) | 9 min |
+| 4 | 🎓 [The FDE Curriculum: A 24-Week Self-Study Path](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/fde-curriculum.html) | 11 min |
+
+#### 07.13 North Star Engagements: Industry by Industry
+
+How an FDE, AI solution architect or consultant finds and solves agentic use cases for a client. Each part is a pair: a Decide article (every agentic idea in an industry or function, ranked in the open, then the winner taken to a business case, an architecture and a 90-day plan, with every made-up decision flagged) and a Build-it lab (a runnable notebook of that agent, cell by cell, in your browser). Banking first: 32 ideas and an AML alert investigation agent.  
+<sub>6 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🧭 [North Star Engagements, Part 0: The Method — From Every Idea to One Funded Agent](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-method.html) | 13 min |
+| 2 | 🧪 [North Star Engagements, Part 0b: The Lab Kit — An Agent You Can Run, Cell by Cell](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-method-lab.html) | 8 min |
+| 3 | 🏦 [North Star Engagements, Part 1: Banking — 32 Agentic Ideas, Ranked, and an AML Alert Agent Built in Depth](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-banking.html) | 32 min |
+| 4 | 🧪 [North Star Engagements, Part 1b: Banking, Build It — The AML Case-File Agent in a Runnable Notebook](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-banking-lab.html) | 25 min |
+| 5 | 🛡️ [North Star Engagements, Part 2: Insurance — 32 Agentic Ideas, Ranked, and a Submission Triage Agent in Depth](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-insurance.html) | 24 min |
+| 6 | 🛠️ [North Star Engagements, Part 2b: Insurance, How It Is Built — The Submission Triage Agent, Component by Component](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/ns-insurance-build.html) | 14 min |
+
+#### 📚 Agent Design, Paper by Paper
+
+What six well-known agent systems got right and wrong, read from the papers themselves: planning, reflection, search, multi-agent roles, perception, people in the loop and safety.  
+<sub>7 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 💬 [Agent Design, Paper by Paper, Part 1: MACRS and the Planner That Chooses the Next Move](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-macrs.html) | 6 min |
+| 2 | 🏆 [Agent Design, Paper by Paper, Part 2: Eureka and the Agent That Writes Its Own Reward](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-eureka.html) | 6 min |
+| 3 | 🧩 [Agent Design, Paper by Paper, Part 3: ChainBuddy and the Blank Page Problem](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-chainbuddy.html) | 6 min |
+| 4 | 🌐 [Agent Design, Paper by Paper, Part 4: WebVoyager and the Agent That Sees the Web](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-webvoyager.html) | 6 min |
+| 5 | 🎨 [Agent Design, Paper by Paper, Part 5: MuLan and Building an Image One Object at a Time](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-mulan.html) | 6 min |
+| 6 | 🦞 [Agent Design, Paper by Paper, Part 6: OpenClaw and the Personal Assistant on Your Own Machine](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-openclaw.html) | 6 min |
+| 7 | 📝 [Agent Design, Paper by Paper, Part 7: Design Exercises: Smart Parking, an AI Hospital and a Review Checklist](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/design-exercises.html) | 6 min |
+
+#### 07.17 Ten Agent Patterns on Gemini 4
+
+From one agent in a loop to swarms and human checkpoints: single agent, sequential, parallel, loop, review and critique, iterative refinement, coordinator, hierarchical decomposition, swarm and human in the loop. Each card has its Gemini 4 model team, when to pick it, a rule from Google's docs, a prompt to try and an animated diagram.  
+<sub>10 articles</sub>
+
+| # | Article | Read |
+|---|---|---|
+| 1 | 🧩 [Agent Patterns on Gemini 4, 01/10: Single agent — Start with one agent and a loop.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-01-single-agent.html) | 4 min |
+| 2 | 🧩 [Agent Patterns on Gemini 4, 02/10: Sequential — A fixed pipeline, one agent per stage.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-02-sequential.html) | 4 min |
+| 3 | 🧩 [Agent Patterns on Gemini 4, 03/10: Parallel — Fan out, then gather once.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-03-parallel.html) | 4 min |
+| 4 | 🧩 [Agent Patterns on Gemini 4, 04/10: Loop — Repeat the sequence until the goal is met.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-04-loop.html) | 4 min |
+| 5 | 🧩 [Agent Patterns on Gemini 4, 05/10: Review and critique — A second model checks it first.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-05-review-critique.html) | 4 min |
+| 6 | 🧩 [Agent Patterns on Gemini 4, 06/10: Iterative refinement — Improve one draft, pass by pass.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-06-iterative-refinement.html) | 4 min |
+| 7 | 🧩 [Agent Patterns on Gemini 4, 07/10: Coordinator — One model routes, specialists do the work.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-07-coordinator.html) | 4 min |
+| 8 | 🧩 [Agent Patterns on Gemini 4, 08/10: Hierarchical decomposition — Break a big goal into layers.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-08-hierarchical.html) | 4 min |
+| 9 | 🧩 [Agent Patterns on Gemini 4, 09/10: Swarm — Experts debate until they converge.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-09-swarm.html) | 4 min |
+| 10 | 🧩 [Agent Patterns on Gemini 4, 10/10: Human in the loop — Pause for a person before it counts.](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/g4-pattern-10-human-in-the-loop.html) | 4 min |
 
 
 ### 08 · Run the Machine · The Maestro
@@ -507,8 +773,14 @@ Phase 5 (founder to CEO) → Phase 6 (the research engine) → Phase 7 (Maestro-
 | 24 | 🛡️ [The Maestro, Bridge to Season 3, Part 1: Safe Areas to Bet On](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/maestro-bridge-safe-bets.html) | 10 min |
 | 25 | 🎯 [The Maestro, Bridge to Season 3, Part 2: Positioning Maestro](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/maestro-bridge-positioning.html) | 10 min |
 
+#### 📰 AI Market Pulse: the month in the AI market
 
+One issue a month: the top moves, funding, what the labs shipped, new entrants, customer signals and a check on our 2027 predictions.  
+<sub>1 articles</sub>
 
+| # | Article | Read |
+|---|---|---|
+| 1 | 📰 [AI Market Pulse, November 2026: Issue #1](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/market-pulse-2026-11.html) | 5 min |
 
 #### 📚 Foundations: the AI market, November 2026
 
@@ -667,7 +939,9 @@ The latest in how frontier models are designed and how they reason, as of Septem
 #### 🧰 Latest in Harness Engineering (Agentic Scaffoldings) — 4-Lens Review
 
 The latest in the systems built around models to turn them into working agents — context and memory, tools, planning loops, verification, guardrails and evaluation — reviewed through four lenses: the research advancing agent scaffolding, the engineering to run it reliably in production, the market of agent frameworks, platforms and protocols, and case studies of real agent harnesses.  
-<sub>10 articles</sub>
+<sub>11 articles</sub>
+
+🆕 *Newest series.*
 
 | # | Article | Read |
 |---|---|---|
@@ -681,6 +955,7 @@ The latest in the systems built around models to turn them into working agents �
 | 8 | 🏛️ [Harness Product Architecture Comparison: Foundry, ADK, LangChain, CrewAI, Temporal, E2B, Browserbase and AgentCore](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/harness-architecture-comparison.html) | 35 min |
 | 9 | 🛠️ [Agentic Developer Workbenches: Cursor, GitHub Copilot, Google Antigravity 2.0 and Devin Desktop Compared](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agentic-developer-workbenches.html) | 35 min |
 | 10 | 🌐 [Harness Engineering Across Real-World Contexts: One Pattern, Nine Domains](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/harness-across-real-world-contexts.html) | 35 min |
+| 11 | 🔀 [The AgentCore Harness, Step by Step: One Request Through the Managed Agent Loop](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agentcore-harness-flow.html) | 8 min |
 
 #### ♻️ Practical RSI — How Agents Are Starting to Improve Themselves
 
@@ -702,7 +977,7 @@ Recursive self-improvement as it actually exists in 2026: agents that evolve the
 #### 🧬 Architecture & Learning Technique: How the Field Actually Got Here
 
 The history of neural network architectures, the separate thread of learning techniques layered on top, and the live debate over what comes after Transformers.  
-<sub>5 articles</sub>
+<sub>6 articles</sub>
 
 | # | Article | Read |
 |---|---|---|
@@ -710,7 +985,8 @@ The history of neural network architectures, the separate thread of learning tec
 | 2 | ⚙️ [How Each Network Architecture Actually Learned](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/how-each-architecture-actually-learned.html) | 110 min |
 | 3 | 🧵 [Two Threads, One Chain: Architecture vs. Learning Technique](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/two-threads-architecture-vs-learning-technique.html) | 85 min |
 | 4 | 🔭 [After Transformers: What's Working, What's a Dead End, What's Next](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/after-transformers-current-methods-and-dead-ends.html) | 90 min |
-| 5 | ⚖️ [The AGI Debate: Scaling vs. New Architectures](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agi-debate-scaling-vs-new-architectures.html) | 65 min |
+| 5 | 🔧 [20 Transformer Upgrades: What Changed Inside the Model Since 2017](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/transformer-upgrades.html) | 19 min |
+| 6 | ⚖️ [The AGI Debate: Scaling vs. New Architectures](https://gopalakrbiec-ui.github.io/FrontierAGI-Academy/blog/agi-debate-scaling-vs-new-architectures.html) | 65 min |
 
 #### 🔍 Topic Explainers: Standalone Deep Dives
 
@@ -798,8 +1074,6 @@ Cross-lab reference pieces this site's lineage articles cite back to — how cap
 
 Half-decade by half-decade back to 2001, then decade by decade to the 1940s: jobs born and gone, pay in real dollars, demand and layoffs, employers, skills, who did the work, and the India and global thread.  
 <sub>13 articles</sub>
-
-🆕 *Newest series.*
 
 | # | Article | Read |
 |---|---|---|
